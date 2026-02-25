@@ -5,23 +5,17 @@ body {
 
 .contain {
     display: grid;
-    background: #ddd ;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
 }
 
 .column {
-    display: grid;
-    width: 100px;
-    height:  100px;
+    padding: 20px;
     background: #000;
-    align-items: center;
-    justify-content: center;
+    
 }
 
 .file {
-    display: grid;
-    width: 100px;
-    height:  100px;
+    padding: 20px;
     background: #444;
-    align-items: center;
-    justify-content: center;
 }
