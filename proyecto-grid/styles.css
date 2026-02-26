@@ -1,4 +1,73 @@
 body {
-    background: #aaa;
+    background:#2229;
     color: white;
+}
+
+.grid {
+    height: 100vh;
+    width: 100vh;
+    display: grid;
+    margin: auto;
+    box-shadow: 0 0 25px #222;
+    background: #eee;
+    border-radius: 8px;
+    grid-template-areas:
+        "header header"
+        "nav main"
+        "footer footer"
+        ;
+    font-family:sans-serif ;
+    text-transform: uppercase;
+}
+
+.grid-header {
+    grid-area: header;
+    display: grid;
+    background-image: url(/html/img/comida.jpeg);
+    background-size: cover;
+    border-radius: 8px;
+    color: white;
+}
+
+.text {
+    display: grid;
+    background-color: #fff9;
+    width: 220px;
+    height: 20px;
+    margin: auto;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 0 25px #0006;
+    color: #333;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+
+.grid-menu {
+    display: grid;
+    grid-area: nav;
+    background: #04e5;
+}
+
+
+.grid-contenido {
+    grid-area: main;
+    width: 100%;
+}
+
+.grid-menu, .grid-contenido {
+    display: grid;
+    grid-template-columns: 1fr 2fr ;
+}
+
+.grid-sidebar {
+    grid-area: aside;
+}
+
+.grid-sidebar, .grid-contenido {
+    background: #09e3;
+}
+
+.grid-footer {
+    grid-area: footer;
 }
