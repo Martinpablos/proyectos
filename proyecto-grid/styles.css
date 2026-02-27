@@ -47,7 +47,7 @@ input {
 .web {
     display: grid;
     height: 100vh;
-    grid-template-columns: repeat(1fr);
+    grid-template-columns: 1fr;
     grid-template-areas: 
     "header header"
     "main main"
@@ -56,7 +56,6 @@ input {
     margin-right: 40px;
     margin: 10px;
     border-radius: 8px;
-    box-shadow
 }
 
 /*estructura de la pagina*/
@@ -65,9 +64,9 @@ input {
 
 .contain-header {
     display: grid;
-    grid-area: header;
     margin-top: 30px;
     justify-content: center;
+    grid-row: 1/2;
 }
 
 h1 {
@@ -93,6 +92,7 @@ h1 {
     display: grid;
     justify-content: center;
     text-align: center;
+    margin-top: 30px;
 }
 
 h2 {
