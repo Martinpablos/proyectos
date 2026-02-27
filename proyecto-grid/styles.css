@@ -1,73 +1,115 @@
 body {
-    background:#2229;
-    color: white;
+    margin: 0;
 }
-
-.grid {
-    height: 100vh;
-    width: 100vh;
+/*caja contenedora general*/
+.contain {
     display: grid;
-    margin: auto;
-    box-shadow: 0 0 25px #222;
-    background: #eee;
+    grid-template-columns: 1fr 9fr;
+    background-color: white;
+    color: #333;
+}
+/*caja navegador*/
+.contain-nav {
+    display: grid;
+    max-width: 50%;
+    justify-content: center;
+    background:transparent;
+    margin: 10px;
     border-radius: 8px;
-    grid-template-areas:
-        "header header"
-        "nav main"
-        "footer footer"
-        ;
-    font-family:sans-serif ;
-    text-transform: uppercase;
+    box-shadow:0 0 15px #3334;
 }
-
-.grid-header {
-    grid-area: header;
+/*items del navegador*/
+.item {
     display: grid;
-    background-image: url(/html/img/comida.jpeg);
+    grid: column;
+    margin: 30px 5px;
+    width: 50px;
+    height: 50px;
+    box-shadow:0 0 15px #3333;
+    border-radius: 10px;
+}
+/*iconos del navegador*/
+.icon-home{
+    background-image: url(/iconos/icono-casa.png);
     background-size: cover;
-    border-radius: 8px;
-    color: white;
+    display: grid;
+    margin: auto;
+    width: 32px;
+    height: 32px;
 }
 
-.text {
+input {
+    border:none;
+    background: transparent;
+}
+
+/*plantilla web*/
+.web {
     display: grid;
-    background-color: #fff9;
-    width: 220px;
-    height: 20px;
+    height: 100vh;
+    grid-template-columns: repeat(1fr);
+    grid-template-areas: 
+    "header header"
+    "main main"
+    "footer footer";
+    background: linear-gradient(#affcfe, transparent, transparent);
+    margin-right: 40px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow
+}
+
+/*estructura de la pagina*/
+
+/*contenido del header*/
+
+.contain-header {
+    display: grid;
+    grid-area: header;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+#search {
+    display: grid;
+    border: none;
+    background: #eee6;
+    box-shadow: 0 0 25px #3335;
+    border-radius: 40px;
+    width: 60vh;
+    height: 38px;
+    font-size: 20px;
+}
+
+/*estructura de la pagina*/
+.contain-main{
+    grid-area:main;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    display: grid;
     margin: auto;
+    max-width:250px ;
+    background: linear-gradient(#affcfe,transparent);
     border: none;
     border-radius: 8px;
-    box-shadow: 0 0 25px #0006;
-    color: #333;
-    font-family: sans-serif;
-    font-weight: 600;
 }
 
-.grid-menu {
-    display: grid;
-    grid-area: nav;
-    background: #04e5;
+.p-main {
+    max-width: 600px;
 }
 
-
-.grid-contenido {
-    grid-area: main;
-    width: 100%;
+.contain-footer{
+    grid-area:footer;
 }
 
-.grid-menu, .grid-contenido {
-    display: grid;
-    grid-template-columns: 1fr 2fr ;
-}
-
-.grid-sidebar {
-    grid-area: aside;
-}
-
-.grid-sidebar, .grid-contenido {
-    background: #09e3;
-}
-
-.grid-footer {
-    grid-area: footer;
-}
