@@ -9,28 +9,39 @@ body {
     color: #333;
 }
 /*caja navegador*/
-.contain-nav {
-    display: grid;
-    max-width: 50%;
-    justify-content: center;
+.sidebar {
+    display: flex;
+    flex-direction:column ;
+    position: fixed;
     background:transparent;
-    margin: 10px;
+    margin: 0 10px;
     border-radius: 8px;
     box-shadow:0 0 15px #3334;
 }
 /*items del navegador*/
 .item {
-    display: grid;
-    grid: column;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     margin: 30px 5px;
     width: 50px;
     height: 50px;
     box-shadow:0 0 15px #3333;
     border-radius: 10px;
 }
+.item:hover {
+    background: #07f3;
+    transform: scale(1.1);
+    transition: 0.3s ease;
+    box-shadow: 0 0 20px #0003;
+}
+
+.item:active {
+    box-shadow: 0 0 15px #00f4;
+}
+
 /*iconos del navegador*/
-.icon-home{
-    background-image: url(/iconos/icono-casa.png);
+.icons {
     background-size: cover;
     display: grid;
     margin: auto;
@@ -38,7 +49,27 @@ body {
     height: 32px;
 }
 
-input {
+.icon-home{
+    background-image: url(/iconos/icon-casa.png);
+}
+
+.icon-favorite {
+    background-image: url(/iconos/icon-favorite.png);
+}
+
+.icon-filter {
+    background-image: url(/iconos/icon-filter.png);
+}
+
+.icon-popular {
+    background-image: url(/iconos/icon-popular.png);
+}
+
+.icon-ayuda {
+    background-image: url(/iconos/icon-ayuda.png);
+}
+
+button {
     border:none;
     background: transparent;
 }
@@ -46,15 +77,16 @@ input {
 /*plantilla web*/
 .web {
     display: grid;
+    width: 80vw;
     height: 100vh;
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
     grid-template-areas: 
-    "header header"
-    "main main"
-    "footer footer";
+    "header"
+    "main"
+    "footer";
     background: linear-gradient(#affcfe, transparent, transparent);
-    margin-right: 40px;
-    margin: 10px;
+    margin: 10px 0px 10px 100px;
+    padding: 10px;
     border-radius: 8px;
 }
 
@@ -62,8 +94,9 @@ input {
 
 /*contenido del header*/
 
-.contain-header {
+.header {
     display: grid;
+    grid-area: header;
     margin-top: 30px;
     justify-content: center;
     grid-row: 1/2;
@@ -81,13 +114,13 @@ h1 {
     background: #eee6;
     box-shadow: 0 0 25px #3335;
     border-radius: 40px;
-    width: 60vh;
+    width: 100%;
     height: 38px;
     font-size: 20px;
 }
 
 /*estructura de la pagina*/
-.contain-main{
+.main{
     grid-area:main;
     display: grid;
     justify-content: center;
@@ -109,7 +142,11 @@ h2 {
     max-width: 600px;
 }
 
-.contain-footer{
+.footer{
     grid-area:footer;
+    display: flex;
+    justify-content: flex-end;
+    padding:30px;
+    background: linear-gradient(transparent,transparent,#07f3);
 }
 
