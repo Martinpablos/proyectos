@@ -9,7 +9,7 @@ body {
     color: #333;
 }
 /*caja navegador*/
-.sidebar {
+.layout__nav {
     display: flex;
     flex-direction:column ;
     position: fixed;
@@ -19,7 +19,7 @@ body {
     box-shadow:0 0 15px #3334;
 }
 /*items del navegador*/
-.item {
+.nav__item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -29,19 +29,15 @@ body {
     box-shadow:0 0 15px #3333;
     border-radius: 10px;
 }
-.item:hover {
+.nav__item:hover {
     background: #07f3;
     transform: scale(1.1);
     transition: 0.3s ease;
     box-shadow: 0 0 20px #0003;
 }
 
-.item:active {
-    box-shadow: 0 0 15px #00f4;
-}
-
 /*iconos del navegador*/
-.icons {
+.item__icons {
     background-size: cover;
     display: grid;
     margin: auto;
@@ -49,23 +45,23 @@ body {
     height: 32px;
 }
 
-.icon-home{
+.icon--home{
     background-image: url(/iconos/icon-casa.png);
 }
 
-.icon-favorite {
+.icon--favorite {
     background-image: url(/iconos/icon-favorite.png);
 }
 
-.icon-filter {
+.icon--filter {
     background-image: url(/iconos/icon-filter.png);
 }
 
-.icon-popular {
+.icon--popular {
     background-image: url(/iconos/icon-popular.png);
 }
 
-.icon-ayuda {
+.icon--ayuda {
     background-image: url(/iconos/icon-ayuda.png);
 }
 
@@ -75,7 +71,7 @@ button {
 }
 
 /*plantilla web*/
-.web {
+.layout__web {
     display: grid;
     width: 80vw;
     height: 100vh;
@@ -94,7 +90,7 @@ button {
 
 /*contenido del header*/
 
-.header {
+.web__header {
     display: grid;
     grid-area: header;
     margin-top: 30px;
@@ -108,7 +104,7 @@ h1 {
     font-size: 40px;
 }
 
-#search {
+#header--item {
     display: grid;
     border: none;
     background: #eee6;
@@ -120,7 +116,7 @@ h1 {
 }
 
 /*estructura de la pagina*/
-.main{
+.layout__main{
     grid-area:main;
     display: grid;
     justify-content: center;
@@ -138,11 +134,11 @@ h2 {
     border-radius: 8px;
 }
 
-.p-main {
+.main__p {
     max-width: 600px;
 }
 
-.footer{
+.layout__footer{
     grid-area:footer;
     display: flex;
     justify-content: flex-end;
