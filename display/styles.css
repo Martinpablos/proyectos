@@ -3,7 +3,7 @@ body {
     font-family: sans-serif ;
     background: #0009;
 }
-
+/*animaciones de fielset y legend*/
 .section__fieldset {
     border: 1px solid #f5ea95;
     background: #48e;
@@ -38,6 +38,8 @@ body {
     padding:6px;
 }
 
+/*animaciones de section con transicion*/
+
 .section__list {
     color: white ; 
     display: flex;
@@ -57,18 +59,6 @@ body {
     transform: scale(1.1);
     border-radius: 3px;
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 .nav {
@@ -110,7 +100,7 @@ body {
     color: white;
 }
 
-
+/*animaciones de texto p */
 
 .contain {
     background: #fff;
