@@ -141,8 +141,13 @@ h2 {
 .layout__footer{
     grid-area:footer;
     display: flex;
-    justify-content: flex-end;
-    padding:30px;
-    background: linear-gradient(transparent,transparent,#07f3);
+    background: #48e;
+    ;
 }
 
+.layout__enlace {
+    color: white;
+    font-weight: 600;
+    margin: auto;
+    padding: 0;
+}
